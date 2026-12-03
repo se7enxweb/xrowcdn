@@ -14,6 +14,7 @@ class xrowCDNInfo
         return array(
             'Name' => "xrow CDN",
             'Version' => "1.0",
+            'Official status' => "Community Project",
             'Copyright' => "Copyright (C) 2009 xrow GmbH",
             'Author' => "xrow GmbH",
             'License' => "GPL License" );
